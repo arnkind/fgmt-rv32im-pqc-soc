@@ -1,0 +1,144 @@
+================================================================================
+M4.5 INDUSTRY-STANDARD IEEE 1800 / UVM 1.2 VERIFICATION REPORT
+DUT: Dual-Issue FGMT RV32IM + Sv32 MMU + Multi-Standard PQC SoC (Basys 3)
+================================================================================
+
+--- [1/3] Running UVM Test: uvm_pqc_multistd_test ---
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(532) @ 203890000: uvm_test_top.env.scb [SCB] [PQC PASS]       SOC_PQC_MULTISTD | KYB(NTT/RT/PWM)=256/256 | DIL_MUL=256/256 | FAL_MUL=512/512 | T1_Concurrent=OK | TotalCyc=10186 Inst=9020 IPC=0.8855 PQC_Occ=9764 SMTHidden=8698
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(381) @ 203890000: uvm_test_top.env.cov [COV] Functional Coverage = 74.77% (8997 sampled events)
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(540) @ 203890000: uvm_test_top.env.scb [SCB] ========================================================================
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(542) @ 203890000: uvm_test_top.env.scb [SCB] UVM SCOREBOARD SUMMARY: 1 / 1 PASSED, 0 FAILED
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(543) @ 203890000: uvm_test_top.env.scb [SCB] ========================================================================
+  UVM_ERROR :    0
+  UVM_FATAL :    0
+  [COV]     1
+  [SCB]     4
+
+--- [2/3] Running UVM Test: uvm_compliance_all_test (50 ELF Binaries) ---
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 26550000: uvm_test_top.env.scb [SCB] [HEX PASS]           rv32ui-p-add.hex | cycles=1319 insts=920 IPC=0.697
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 42830000: uvm_test_top.env.scb [SCB] [HEX PASS]          rv32ui-p-addi.hex | cycles=805 insts=540 IPC=0.671
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 71150000: uvm_test_top.env.scb [SCB] [HEX PASS]           rv32ui-p-and.hex | cycles=1407 insts=988 IPC=0.702
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 85150000: uvm_test_top.env.scb [SCB] [HEX PASS]          rv32ui-p-andi.hex | cycles=691 insts=465 IPC=0.673
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 92350000: uvm_test_top.env.scb [SCB] [HEX PASS]         rv32ui-p-auipc.hex | cycles=351 insts=212 IPC=0.604
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 110750000: uvm_test_top.env.scb [SCB] [HEX PASS]           rv32ui-p-beq.hex | cycles=911 insts=617 IPC=0.677
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 130870000: uvm_test_top.env.scb [SCB] [HEX PASS]           rv32ui-p-bge.hex | cycles=997 insts=666 IPC=0.668
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 152190000: uvm_test_top.env.scb [SCB] [HEX PASS]          rv32ui-p-bgeu.hex | cycles=1057 insts=711 IPC=0.673
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 170590000: uvm_test_top.env.scb [SCB] [HEX PASS]           rv32ui-p-blt.hex | cycles=911 insts=617 IPC=0.677
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 190630000: uvm_test_top.env.scb [SCB] [HEX PASS]          rv32ui-p-bltu.hex | cycles=993 insts=673 IPC=0.678
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 209150000: uvm_test_top.env.scb [SCB] [HEX PASS]           rv32ui-p-bne.hex | cycles=917 insts=616 IPC=0.672
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 227470000: uvm_test_top.env.scb [SCB] [HEX PASS]       rv32ui-p-fence_i.hex | cycles=907 insts=671 IPC=0.740
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 234630000: uvm_test_top.env.scb [SCB] [HEX PASS]           rv32ui-p-jal.hex | cycles=349 insts=206 IPC=0.590
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 245030000: uvm_test_top.env.scb [SCB] [HEX PASS]          rv32ui-p-jalr.hex | cycles=511 insts=321 IPC=0.628
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 261790000: uvm_test_top.env.scb [SCB] [HEX PASS]            rv32ui-p-lb.hex | cycles=829 insts=567 IPC=0.684
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 278550000: uvm_test_top.env.scb [SCB] [HEX PASS]           rv32ui-p-lbu.hex | cycles=829 insts=567 IPC=0.684
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 296630000: uvm_test_top.env.scb [SCB] [HEX PASS]            rv32ui-p-lh.hex | cycles=895 insts=610 IPC=0.682
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 315030000: uvm_test_top.env.scb [SCB] [HEX PASS]           rv32ui-p-lhu.hex | cycles=911 insts=623 IPC=0.684
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 322310000: uvm_test_top.env.scb [SCB] [HEX PASS]           rv32ui-p-lui.hex | cycles=355 insts=220 IPC=0.620
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 341010000: uvm_test_top.env.scb [SCB] [HEX PASS]            rv32ui-p-lw.hex | cycles=926 insts=632 IPC=0.683
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 375530000: uvm_test_top.env.scb [SCB] [HEX PASS]       rv32ui-p-ma_data.hex | cycles=1717 insts=941 IPC=0.548
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 404330000: uvm_test_top.env.scb [SCB] [HEX PASS]            rv32ui-p-or.hex | cycles=1431 insts=999 IPC=0.698
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 418650000: uvm_test_top.env.scb [SCB] [HEX PASS]           rv32ui-p-ori.hex | cycles=707 insts=476 IPC=0.673
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 444610000: uvm_test_top.env.scb [SCB] [HEX PASS]            rv32ui-p-sb.hex | cycles=1289 insts=911 IPC=0.707
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 473890000: uvm_test_top.env.scb [SCB] [HEX PASS]            rv32ui-p-sh.hex | cycles=1455 insts=1033 IPC=0.710
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 479770000: uvm_test_top.env.scb [SCB] [HEX PASS]        rv32ui-p-simple.hex | cycles=285 insts=174 IPC=0.611
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 507810000: uvm_test_top.env.scb [SCB] [HEX PASS]           rv32ui-p-sll.hex | cycles=1393 insts=971 IPC=0.697
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 524290000: uvm_test_top.env.scb [SCB] [HEX PASS]          rv32ui-p-slli.hex | cycles=815 insts=542 IPC=0.665
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 550050000: uvm_test_top.env.scb [SCB] [HEX PASS]           rv32ui-p-slt.hex | cycles=1279 insts=896 IPC=0.701
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 566090000: uvm_test_top.env.scb [SCB] [HEX PASS]          rv32ui-p-slti.hex | cycles=793 insts=529 IPC=0.667
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 582170000: uvm_test_top.env.scb [SCB] [HEX PASS]         rv32ui-p-sltiu.hex | cycles=795 insts=530 IPC=0.667
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 607930000: uvm_test_top.env.scb [SCB] [HEX PASS]          rv32ui-p-sltu.hex | cycles=1279 insts=896 IPC=0.701
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 637010000: uvm_test_top.env.scb [SCB] [HEX PASS]           rv32ui-p-sra.hex | cycles=1445 insts=1006 IPC=0.696
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 654330000: uvm_test_top.env.scb [SCB] [HEX PASS]          rv32ui-p-srai.hex | cycles=857 insts=574 IPC=0.670
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 683210000: uvm_test_top.env.scb [SCB] [HEX PASS]           rv32ui-p-srl.hex | cycles=1435 insts=995 IPC=0.693
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 699890000: uvm_test_top.env.scb [SCB] [HEX PASS]          rv32ui-p-srli.hex | cycles=825 insts=556 IPC=0.674
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 725770000: uvm_test_top.env.scb [SCB] [HEX PASS]           rv32ui-p-sub.hex | cycles=1285 insts=899 IPC=0.700
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 755770000: uvm_test_top.env.scb [SCB] [HEX PASS]            rv32ui-p-sw.hex | cycles=1491 insts=1054 IPC=0.707
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 783970000: uvm_test_top.env.scb [SCB] [HEX PASS]           rv32ui-p-xor.hex | cycles=1401 insts=987 IPC=0.704
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 798930000: uvm_test_top.env.scb [SCB] [HEX PASS]          rv32ui-p-xori.hex | cycles=739 insts=490 IPC=0.663
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 811470000: uvm_test_top.env.scb [SCB] [HEX PASS]           rv32um-p-div.hex | cycles=618 insts=283 IPC=0.458
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 824650000: uvm_test_top.env.scb [SCB] [HEX PASS]          rv32um-p-divu.hex | cycles=650 insts=290 IPC=0.446
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 850450000: uvm_test_top.env.scb [SCB] [HEX PASS]           rv32um-p-mul.hex | cycles=1281 insts=897 IPC=0.700
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 876930000: uvm_test_top.env.scb [SCB] [HEX PASS]          rv32um-p-mulh.hex | cycles=1315 insts=914 IPC=0.695
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 903410000: uvm_test_top.env.scb [SCB] [HEX PASS]        rv32um-p-mulhsu.hex | cycles=1315 insts=914 IPC=0.695
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 929890000: uvm_test_top.env.scb [SCB] [HEX PASS]         rv32um-p-mulhu.hex | cycles=1315 insts=914 IPC=0.695
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 942430000: uvm_test_top.env.scb [SCB] [HEX PASS]           rv32um-p-rem.hex | cycles=618 insts=283 IPC=0.458
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 955610000: uvm_test_top.env.scb [SCB] [HEX PASS]          rv32um-p-remu.hex | cycles=650 insts=283 IPC=0.435
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 969910000: uvm_test_top.env.scb [SCB] [HEX PASS]          m1_priv_suite.hex | cycles=706 insts=285 IPC=0.404
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(456) @ 998150000: uvm_test_top.env.scb [SCB] [HEX PASS]           m3_sv32_test.hex | cycles=1403 insts=608 IPC=0.433
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(381) @ 998150000: uvm_test_top.env.cov [COV] Functional Coverage = 79.09% (28317 sampled events)
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(540) @ 998150000: uvm_test_top.env.scb [SCB] ========================================================================
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(542) @ 998150000: uvm_test_top.env.scb [SCB] UVM SCOREBOARD SUMMARY: 50 / 50 PASSED, 0 FAILED
+  UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(543) @ 998150000: uvm_test_top.env.scb [SCB] ========================================================================
+  UVM_ERROR :    0
+  UVM_FATAL :    0
+  [COV]     1
+  [SCB]    53
+
+--- [3/3] Running UVM Test: uvm_multiseed_stress_test (Seeds=[101, 202, 303, 404, 505]) ---
+
+  [Seed 101]
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(497) @ 1013450000: uvm_test_top.env.scb [SCB] [RAND PASS]        RV32IM_20K_PURE | RegErr=0 MemErr=0 | RetInst=19068 (T0=9584,T1=9484) Cyc=50664 | EndIPC=0.3764 SteadyIPC=0.3765 DualIssue=14.8% | I$Miss=16224 D$Miss=3340 BPMiss=773 PQC_Cyc=0
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(497) @ 2174470000: uvm_test_top.env.scb [SCB] [RAND PASS]         RV32IM_20K_PQC | RegErr=0 MemErr=0 | RetInst=20306 (T0=9582,T1=10724) Cyc=58042 | EndIPC=0.3499 SteadyIPC=0.3373 DualIssue=13.1% | I$Miss=17322 D$Miss=3796 BPMiss=712 PQC_Cyc=1076
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(381) @ 2174470000: uvm_test_top.env.cov [COV] Functional Coverage = 79.45% (29442 sampled events)
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(540) @ 2174470000: uvm_test_top.env.scb [SCB] ========================================================================
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(542) @ 2174470000: uvm_test_top.env.scb [SCB] UVM SCOREBOARD SUMMARY: 2 / 2 PASSED, 0 FAILED
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(543) @ 2174470000: uvm_test_top.env.scb [SCB] ========================================================================
+    UVM_ERROR :    0
+    UVM_FATAL :    0
+    [COV]     1
+    [SCB]     5
+
+  [Seed 202]
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(497) @ 999750000: uvm_test_top.env.scb [SCB] [RAND PASS]        RV32IM_20K_PURE | RegErr=0 MemErr=0 | RetInst=19235 (T0=9637,T1=9598) Cyc=49979 | EndIPC=0.3849 SteadyIPC=0.3847 DualIssue=15.7% | I$Miss=18084 D$Miss=3968 BPMiss=520 PQC_Cyc=0
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(497) @ 2011670000: uvm_test_top.env.scb [SCB] [RAND PASS]         RV32IM_20K_PQC | RegErr=0 MemErr=0 | RetInst=20517 (T0=9604,T1=10913) Cyc=50587 | EndIPC=0.4056 SteadyIPC=0.3916 DualIssue=15.5% | I$Miss=17269 D$Miss=3168 BPMiss=598 PQC_Cyc=1076
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(381) @ 2011670000: uvm_test_top.env.cov [COV] Functional Coverage = 79.45% (29301 sampled events)
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(540) @ 2011670000: uvm_test_top.env.scb [SCB] ========================================================================
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(542) @ 2011670000: uvm_test_top.env.scb [SCB] UVM SCOREBOARD SUMMARY: 2 / 2 PASSED, 0 FAILED
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(543) @ 2011670000: uvm_test_top.env.scb [SCB] ========================================================================
+    UVM_ERROR :    0
+    UVM_FATAL :    0
+    [COV]     1
+    [SCB]     5
+
+  [Seed 303]
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(497) @ 1068910000: uvm_test_top.env.scb [SCB] [RAND PASS]        RV32IM_20K_PURE | RegErr=0 MemErr=0 | RetInst=19217 (T0=9461,T1=9756) Cyc=53437 | EndIPC=0.3596 SteadyIPC=0.3588 DualIssue=14.9% | I$Miss=16689 D$Miss=4136 BPMiss=660 PQC_Cyc=0
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(497) @ 2185910000: uvm_test_top.env.scb [SCB] [RAND PASS]         RV32IM_20K_PQC | RegErr=0 MemErr=0 | RetInst=20752 (T0=9918,T1=10834) Cyc=55841 | EndIPC=0.3716 SteadyIPC=0.3595 DualIssue=14.4% | I$Miss=16311 D$Miss=3044 BPMiss=478 PQC_Cyc=1083
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(381) @ 2185910000: uvm_test_top.env.cov [COV] Functional Coverage = 79.45% (29236 sampled events)
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(540) @ 2185910000: uvm_test_top.env.scb [SCB] ========================================================================
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(542) @ 2185910000: uvm_test_top.env.scb [SCB] UVM SCOREBOARD SUMMARY: 2 / 2 PASSED, 0 FAILED
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(543) @ 2185910000: uvm_test_top.env.scb [SCB] ========================================================================
+    UVM_ERROR :    0
+    UVM_FATAL :    0
+    [COV]     1
+    [SCB]     5
+
+  [Seed 404]
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(497) @ 1042050000: uvm_test_top.env.scb [SCB] [RAND PASS]        RV32IM_20K_PURE | RegErr=0 MemErr=0 | RetInst=19637 (T0=10023,T1=9614) Cyc=52094 | EndIPC=0.3770 SteadyIPC=0.3769 DualIssue=15.2% | I$Miss=16482 D$Miss=3508 BPMiss=498 PQC_Cyc=0
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(497) @ 2041290000: uvm_test_top.env.scb [SCB] [RAND PASS]         RV32IM_20K_PQC | RegErr=0 MemErr=0 | RetInst=20073 (T0=9433,T1=10640) Cyc=49953 | EndIPC=0.4018 SteadyIPC=0.3884 DualIssue=15.7% | I$Miss=17664 D$Miss=3348 BPMiss=695 PQC_Cyc=1076
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(381) @ 2041290000: uvm_test_top.env.cov [COV] Functional Coverage = 79.45% (28633 sampled events)
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(540) @ 2041290000: uvm_test_top.env.scb [SCB] ========================================================================
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(542) @ 2041290000: uvm_test_top.env.scb [SCB] UVM SCOREBOARD SUMMARY: 2 / 2 PASSED, 0 FAILED
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(543) @ 2041290000: uvm_test_top.env.scb [SCB] ========================================================================
+    UVM_ERROR :    0
+    UVM_FATAL :    0
+    [COV]     1
+    [SCB]     5
+
+  [Seed 505]
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(497) @ 1109210000: uvm_test_top.env.scb [SCB] [RAND PASS]        RV32IM_20K_PURE | RegErr=0 MemErr=0 | RetInst=19180 (T0=9623,T1=9557) Cyc=55452 | EndIPC=0.3459 SteadyIPC=0.3459 DualIssue=13.3% | I$Miss=16844 D$Miss=3352 BPMiss=661 PQC_Cyc=0
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(497) @ 2071130000: uvm_test_top.env.scb [SCB] [RAND PASS]         RV32IM_20K_PQC | RegErr=0 MemErr=0 | RetInst=20252 (T0=9657,T1=10595) Cyc=48087 | EndIPC=0.4212 SteadyIPC=0.4077 DualIssue=16.1% | I$Miss=17673 D$Miss=4448 BPMiss=681 PQC_Cyc=1076
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(381) @ 2071130000: uvm_test_top.env.cov [COV] Functional Coverage = 79.45% (29183 sampled events)
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(540) @ 2071130000: uvm_test_top.env.scb [SCB] ========================================================================
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(542) @ 2071130000: uvm_test_top.env.scb [SCB] UVM SCOREBOARD SUMMARY: 2 / 2 PASSED, 0 FAILED
+    UVM_INFO D:/project 1/riscv_pqc_soc_v2/uvm/pqc_soc_uvm_pkg.sv(543) @ 2071130000: uvm_test_top.env.scb [SCB] ========================================================================
+    UVM_ERROR :    0
+    UVM_FATAL :    0
+    [COV]     1
+    [SCB]     5
+
+================================================================================
+TOTAL MULTI-SEED DYNAMIC INSTRUCTIONS RETIRED : 198,237
+PURE DUAL-HART RV32IM STEADY IPC RANGE          : min=0.3459, max=0.3847, avg=0.3686
+MIXED RV32IM + PQC CONCURRENT STEADY IPC RANGE  : min=0.3373, max=0.4077, avg=0.3769
+OVERALL M4.5 UVM STATUS                         : ALL PASS
+================================================================================

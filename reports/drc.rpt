@@ -1,0 +1,519 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Fri Dec 25 23:46:43 2026
+| Host         : LAPTOP-QHH6V6AD running 64-bit major release  (build 9200)
+| Command      : report_drc -file reports_verified_50_v5/drc.rpt
+| Design       : fpga_top
+| Device       : xc7a35tcpg236-1
+| Speed File   : -1
+| Design State : Fully Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: checkpoint_verified_50_v4_routed
+      Design limits: <entire design considered>
+           Ruledeck: default
+             Max checks: <unlimited>
+             Checks found: 96
++-----------+----------+-------------------------+--------+
+| Rule      | Severity | Description             | Checks |
++-----------+----------+-------------------------+--------+
+| DPIP-1    | Warning  | Input pipelining        | 28     |
+| DPOP-1    | Warning  | PREG Output pipelining  | 16     |
+| DPOP-2    | Warning  | MREG Output pipelining  | 16     |
+| PDCN-1569 | Warning  | LUT equation term check | 36     |
++-----------+----------+-------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+DPIP-1#1 Warning
+Input pipelining  
+DSP CPU/ALU0/mul_prod input CPU/ALU0/mul_prod/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#2 Warning
+Input pipelining  
+DSP CPU/ALU0/mul_prod input CPU/ALU0/mul_prod/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#3 Warning
+Input pipelining  
+DSP CPU/ALU0/mul_prod__0 input CPU/ALU0/mul_prod__0/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#4 Warning
+Input pipelining  
+DSP CPU/ALU0/mul_prod__0 input CPU/ALU0/mul_prod__0/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#5 Warning
+Input pipelining  
+DSP CPU/ALU0/mul_prod__1 input CPU/ALU0/mul_prod__1/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#6 Warning
+Input pipelining  
+DSP CPU/ALU0/mul_prod__1 input CPU/ALU0/mul_prod__1/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#7 Warning
+Input pipelining  
+DSP CPU/ALU0/mul_prod__2 input CPU/ALU0/mul_prod__2/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#8 Warning
+Input pipelining  
+DSP CPU/ALU0/mul_prod__2 input CPU/ALU0/mul_prod__2/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#9 Warning
+Input pipelining  
+DSP CPU/ALU1/mul_prod input CPU/ALU1/mul_prod/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#10 Warning
+Input pipelining  
+DSP CPU/ALU1/mul_prod input CPU/ALU1/mul_prod/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#11 Warning
+Input pipelining  
+DSP CPU/ALU1/mul_prod__0 input CPU/ALU1/mul_prod__0/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#12 Warning
+Input pipelining  
+DSP CPU/ALU1/mul_prod__0 input CPU/ALU1/mul_prod__0/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#13 Warning
+Input pipelining  
+DSP CPU/ALU1/mul_prod__1 input CPU/ALU1/mul_prod__1/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#14 Warning
+Input pipelining  
+DSP CPU/ALU1/mul_prod__1 input CPU/ALU1/mul_prod__1/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#15 Warning
+Input pipelining  
+DSP CPU/ALU1/mul_prod__2 input CPU/ALU1/mul_prod__2/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#16 Warning
+Input pipelining  
+DSP CPU/ALU1/mul_prod__2 input CPU/ALU1/mul_prod__2/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#17 Warning
+Input pipelining  
+DSP CPU/PQC/u_ntt_core/u_pe0/u_reducer/in00 input CPU/PQC/u_ntt_core/u_pe0/u_reducer/in00/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#18 Warning
+Input pipelining  
+DSP CPU/PQC/u_ntt_core/u_pe0/u_reducer/in00 input CPU/PQC/u_ntt_core/u_pe0/u_reducer/in00/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#19 Warning
+Input pipelining  
+DSP CPU/PQC/u_ntt_core/u_pe0/u_reducer/in00__0 input CPU/PQC/u_ntt_core/u_pe0/u_reducer/in00__0/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#20 Warning
+Input pipelining  
+DSP CPU/PQC/u_ntt_core/u_pe1/u_reducer/in00 input CPU/PQC/u_ntt_core/u_pe1/u_reducer/in00/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#21 Warning
+Input pipelining  
+DSP CPU/PQC/u_ntt_core/u_pe1/u_reducer/in00 input CPU/PQC/u_ntt_core/u_pe1/u_reducer/in00/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#22 Warning
+Input pipelining  
+DSP CPU/PQC/u_ntt_core/u_pe1/u_reducer/in00__0 input CPU/PQC/u_ntt_core/u_pe1/u_reducer/in00__0/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#23 Warning
+Input pipelining  
+DSP CPU/PQC/u_ntt_core/u_pe2/u_reducer/in00 input CPU/PQC/u_ntt_core/u_pe2/u_reducer/in00/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#24 Warning
+Input pipelining  
+DSP CPU/PQC/u_ntt_core/u_pe2/u_reducer/in00 input CPU/PQC/u_ntt_core/u_pe2/u_reducer/in00/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#25 Warning
+Input pipelining  
+DSP CPU/PQC/u_ntt_core/u_pe2/u_reducer/in00__0 input CPU/PQC/u_ntt_core/u_pe2/u_reducer/in00__0/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#26 Warning
+Input pipelining  
+DSP CPU/PQC/u_ntt_core/u_pe3/u_reducer/in00 input CPU/PQC/u_ntt_core/u_pe3/u_reducer/in00/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#27 Warning
+Input pipelining  
+DSP CPU/PQC/u_ntt_core/u_pe3/u_reducer/in00 input CPU/PQC/u_ntt_core/u_pe3/u_reducer/in00/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#28 Warning
+Input pipelining  
+DSP CPU/PQC/u_ntt_core/u_pe3/u_reducer/in00__0 input CPU/PQC/u_ntt_core/u_pe3/u_reducer/in00__0/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPOP-1#1 Warning
+PREG Output pipelining  
+DSP CPU/ALU0/mul_prod output CPU/ALU0/mul_prod/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#2 Warning
+PREG Output pipelining  
+DSP CPU/ALU0/mul_prod__0 output CPU/ALU0/mul_prod__0/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#3 Warning
+PREG Output pipelining  
+DSP CPU/ALU0/mul_prod__1 output CPU/ALU0/mul_prod__1/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#4 Warning
+PREG Output pipelining  
+DSP CPU/ALU0/mul_prod__2 output CPU/ALU0/mul_prod__2/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#5 Warning
+PREG Output pipelining  
+DSP CPU/ALU1/mul_prod output CPU/ALU1/mul_prod/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#6 Warning
+PREG Output pipelining  
+DSP CPU/ALU1/mul_prod__0 output CPU/ALU1/mul_prod__0/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#7 Warning
+PREG Output pipelining  
+DSP CPU/ALU1/mul_prod__1 output CPU/ALU1/mul_prod__1/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#8 Warning
+PREG Output pipelining  
+DSP CPU/ALU1/mul_prod__2 output CPU/ALU1/mul_prod__2/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#9 Warning
+PREG Output pipelining  
+DSP CPU/PQC/u_ntt_core/u_pe0/u_reducer/in00 output CPU/PQC/u_ntt_core/u_pe0/u_reducer/in00/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#10 Warning
+PREG Output pipelining  
+DSP CPU/PQC/u_ntt_core/u_pe0/u_reducer/in00__0 output CPU/PQC/u_ntt_core/u_pe0/u_reducer/in00__0/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#11 Warning
+PREG Output pipelining  
+DSP CPU/PQC/u_ntt_core/u_pe1/u_reducer/in00 output CPU/PQC/u_ntt_core/u_pe1/u_reducer/in00/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#12 Warning
+PREG Output pipelining  
+DSP CPU/PQC/u_ntt_core/u_pe1/u_reducer/in00__0 output CPU/PQC/u_ntt_core/u_pe1/u_reducer/in00__0/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#13 Warning
+PREG Output pipelining  
+DSP CPU/PQC/u_ntt_core/u_pe2/u_reducer/in00 output CPU/PQC/u_ntt_core/u_pe2/u_reducer/in00/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#14 Warning
+PREG Output pipelining  
+DSP CPU/PQC/u_ntt_core/u_pe2/u_reducer/in00__0 output CPU/PQC/u_ntt_core/u_pe2/u_reducer/in00__0/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#15 Warning
+PREG Output pipelining  
+DSP CPU/PQC/u_ntt_core/u_pe3/u_reducer/in00 output CPU/PQC/u_ntt_core/u_pe3/u_reducer/in00/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#16 Warning
+PREG Output pipelining  
+DSP CPU/PQC/u_ntt_core/u_pe3/u_reducer/in00__0 output CPU/PQC/u_ntt_core/u_pe3/u_reducer/in00__0/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-2#1 Warning
+MREG Output pipelining  
+DSP CPU/ALU0/mul_prod multiplier stage CPU/ALU0/mul_prod/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#2 Warning
+MREG Output pipelining  
+DSP CPU/ALU0/mul_prod__0 multiplier stage CPU/ALU0/mul_prod__0/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#3 Warning
+MREG Output pipelining  
+DSP CPU/ALU0/mul_prod__1 multiplier stage CPU/ALU0/mul_prod__1/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#4 Warning
+MREG Output pipelining  
+DSP CPU/ALU0/mul_prod__2 multiplier stage CPU/ALU0/mul_prod__2/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#5 Warning
+MREG Output pipelining  
+DSP CPU/ALU1/mul_prod multiplier stage CPU/ALU1/mul_prod/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#6 Warning
+MREG Output pipelining  
+DSP CPU/ALU1/mul_prod__0 multiplier stage CPU/ALU1/mul_prod__0/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#7 Warning
+MREG Output pipelining  
+DSP CPU/ALU1/mul_prod__1 multiplier stage CPU/ALU1/mul_prod__1/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#8 Warning
+MREG Output pipelining  
+DSP CPU/ALU1/mul_prod__2 multiplier stage CPU/ALU1/mul_prod__2/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#9 Warning
+MREG Output pipelining  
+DSP CPU/PQC/u_ntt_core/u_pe0/u_reducer/in00 multiplier stage CPU/PQC/u_ntt_core/u_pe0/u_reducer/in00/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#10 Warning
+MREG Output pipelining  
+DSP CPU/PQC/u_ntt_core/u_pe0/u_reducer/in00__0 multiplier stage CPU/PQC/u_ntt_core/u_pe0/u_reducer/in00__0/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#11 Warning
+MREG Output pipelining  
+DSP CPU/PQC/u_ntt_core/u_pe1/u_reducer/in00 multiplier stage CPU/PQC/u_ntt_core/u_pe1/u_reducer/in00/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#12 Warning
+MREG Output pipelining  
+DSP CPU/PQC/u_ntt_core/u_pe1/u_reducer/in00__0 multiplier stage CPU/PQC/u_ntt_core/u_pe1/u_reducer/in00__0/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#13 Warning
+MREG Output pipelining  
+DSP CPU/PQC/u_ntt_core/u_pe2/u_reducer/in00 multiplier stage CPU/PQC/u_ntt_core/u_pe2/u_reducer/in00/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#14 Warning
+MREG Output pipelining  
+DSP CPU/PQC/u_ntt_core/u_pe2/u_reducer/in00__0 multiplier stage CPU/PQC/u_ntt_core/u_pe2/u_reducer/in00__0/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#15 Warning
+MREG Output pipelining  
+DSP CPU/PQC/u_ntt_core/u_pe3/u_reducer/in00 multiplier stage CPU/PQC/u_ntt_core/u_pe3/u_reducer/in00/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#16 Warning
+MREG Output pipelining  
+DSP CPU/PQC/u_ntt_core/u_pe3/u_reducer/in00__0 multiplier stage CPU/PQC/u_ntt_core/u_pe3/u_reducer/in00__0/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+PDCN-1569#1 Warning
+LUT equation term check  
+Used physical LUT pin 'A1' of cell CPU/PQC/u_ntt_core/u_pe0/u_reducer/prod_sub_s2[7]_i_6 (pin CPU/PQC/u_ntt_core/u_pe0/u_reducer/prod_sub_s2[7]_i_6/I1) in site SLICE_X51Y33 is not included in the LUT equation: 'O6=(A6+~A6)*((A4*(~A3))+((~A4)*A3))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#2 Warning
+LUT equation term check  
+Used physical LUT pin 'A1' of cell CPU/PQC/u_ntt_core/u_pe0/u_reducer/prod_sub_s2[7]_i_7 (pin CPU/PQC/u_ntt_core/u_pe0/u_reducer/prod_sub_s2[7]_i_7/I1) in site SLICE_X51Y33 is not included in the LUT equation: 'O6=(A6+~A6)*((A5*(~A3))+((~A5)*A3))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#3 Warning
+LUT equation term check  
+Used physical LUT pin 'A1' of cell CPU/PQC/u_ntt_core/u_pe1/u_reducer/prod_sub_s2[3]_i_6 (pin CPU/PQC/u_ntt_core/u_pe1/u_reducer/prod_sub_s2[3]_i_6/I1) in site SLICE_X4Y33 is not included in the LUT equation: 'O6=(A6+~A6)*((A4*(~A2))+((~A4)*A2))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#4 Warning
+LUT equation term check  
+Used physical LUT pin 'A1' of cell CPU/PQC/u_ntt_core/u_pe1/u_reducer/prod_sub_s2[3]_i_7 (pin CPU/PQC/u_ntt_core/u_pe1/u_reducer/prod_sub_s2[3]_i_7/I1) in site SLICE_X4Y33 is not included in the LUT equation: 'O6=(A6+~A6)*((A5*(~A2))+((~A5)*A2))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#5 Warning
+LUT equation term check  
+Used physical LUT pin 'A1' of cell CPU/PQC/u_ntt_core/u_pe2/u_reducer/prod_sub_s2[3]_i_6 (pin CPU/PQC/u_ntt_core/u_pe2/u_reducer/prod_sub_s2[3]_i_6/I1) in site SLICE_X56Y36 is not included in the LUT equation: 'O6=(A6+~A6)*((A2*(~A4))+((~A2)*A4))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#6 Warning
+LUT equation term check  
+Used physical LUT pin 'A1' of cell CPU/PQC/u_ntt_core/u_pe2/u_reducer/prod_sub_s2[3]_i_7 (pin CPU/PQC/u_ntt_core/u_pe2/u_reducer/prod_sub_s2[3]_i_7/I1) in site SLICE_X56Y36 is not included in the LUT equation: 'O6=(A6+~A6)*((A3*(~A4))+((~A3)*A4))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#7 Warning
+LUT equation term check  
+Used physical LUT pin 'A1' of cell CPU/PQC/u_ntt_core/u_pe3/u_reducer/prod_sub_s2[3]_i_6 (pin CPU/PQC/u_ntt_core/u_pe3/u_reducer/prod_sub_s2[3]_i_6/I1) in site SLICE_X1Y19 is not included in the LUT equation: 'O6=(A6+~A6)*((A3*(~A2))+((~A3)*A2))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#8 Warning
+LUT equation term check  
+Used physical LUT pin 'A2' of cell CPU/PQC/u_ntt_core/u_pe0/u_reducer/prod_sub_s2[3]_i_6 (pin CPU/PQC/u_ntt_core/u_pe0/u_reducer/prod_sub_s2[3]_i_6/I1) in site SLICE_X51Y32 is not included in the LUT equation: 'O6=(A6+~A6)*((A3*(~A5))+((~A3)*A5))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#9 Warning
+LUT equation term check  
+Used physical LUT pin 'A2' of cell CPU/PQC/u_ntt_core/u_pe0/u_reducer/prod_sub_s2[3]_i_7 (pin CPU/PQC/u_ntt_core/u_pe0/u_reducer/prod_sub_s2[3]_i_7/I1) in site SLICE_X51Y32 is not included in the LUT equation: 'O6=(A6+~A6)*((A4*(~A3))+((~A4)*A3))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#10 Warning
+LUT equation term check  
+Used physical LUT pin 'A2' of cell CPU/PQC/u_ntt_core/u_pe0/u_reducer/prod_sub_s2[3]_i_8 (pin CPU/PQC/u_ntt_core/u_pe0/u_reducer/prod_sub_s2[3]_i_8/I1) in site SLICE_X51Y32 is not included in the LUT equation: 'O6=(A6+~A6)*((A4*(~A1))+((~A4)*A1))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#11 Warning
+LUT equation term check  
+Used physical LUT pin 'A2' of cell CPU/PQC/u_ntt_core/u_pe0/u_reducer/prod_sub_s2[3]_i_9 (pin CPU/PQC/u_ntt_core/u_pe0/u_reducer/prod_sub_s2[3]_i_9/I1) in site SLICE_X51Y32 is not included in the LUT equation: 'O6=(A6+~A6)*((A4*(~A1))+((~A4)*A1))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#12 Warning
+LUT equation term check  
+Used physical LUT pin 'A2' of cell CPU/PQC/u_ntt_core/u_pe2/u_reducer/prod_sub_s2[31]_i_20 (pin CPU/PQC/u_ntt_core/u_pe2/u_reducer/prod_sub_s2[31]_i_20/I1) in site SLICE_X48Y44 is not included in the LUT equation: 'O6=(A3*A6)+(A3*(~A6)*A1)+(A3*(~A6)*(~A1)*(~A4))+((~A3))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#13 Warning
+LUT equation term check  
+Used physical LUT pin 'A3' of cell CPU/PQC/u_ntt_core/u_pe0/u_reducer/prod_sub_s2[7]_i_8 (pin CPU/PQC/u_ntt_core/u_pe0/u_reducer/prod_sub_s2[7]_i_8/I1) in site SLICE_X51Y33 is not included in the LUT equation: 'O6=(A6+~A6)*((A2*(~A4))+((~A2)*A4))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#14 Warning
+LUT equation term check  
+Used physical LUT pin 'A3' of cell CPU/PQC/u_ntt_core/u_pe0/u_reducer/prod_sub_s2[7]_i_9 (pin CPU/PQC/u_ntt_core/u_pe0/u_reducer/prod_sub_s2[7]_i_9/I1) in site SLICE_X51Y33 is not included in the LUT equation: 'O6=(A6+~A6)*((A1*(~A4))+((~A1)*A4))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#15 Warning
+LUT equation term check  
+Used physical LUT pin 'A3' of cell CPU/PQC/u_ntt_core/u_pe1/u_reducer/prod_sub_s2[7]_i_6 (pin CPU/PQC/u_ntt_core/u_pe1/u_reducer/prod_sub_s2[7]_i_6/I1) in site SLICE_X4Y34 is not included in the LUT equation: 'O6=(A6+~A6)*((A1*(~A2))+((~A1)*A2))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#16 Warning
+LUT equation term check  
+Used physical LUT pin 'A3' of cell CPU/PQC/u_ntt_core/u_pe1/u_reducer/prod_sub_s2[7]_i_7 (pin CPU/PQC/u_ntt_core/u_pe1/u_reducer/prod_sub_s2[7]_i_7/I1) in site SLICE_X4Y34 is not included in the LUT equation: 'O6=(A6+~A6)*((A4*(~A2))+((~A4)*A2))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#17 Warning
+LUT equation term check  
+Used physical LUT pin 'A3' of cell CPU/PQC/u_ntt_core/u_pe1/u_reducer/prod_sub_s2[7]_i_8 (pin CPU/PQC/u_ntt_core/u_pe1/u_reducer/prod_sub_s2[7]_i_8/I1) in site SLICE_X4Y34 is not included in the LUT equation: 'O6=(A6+~A6)*((A4*(~A1))+((~A4)*A1))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#18 Warning
+LUT equation term check  
+Used physical LUT pin 'A3' of cell CPU/PQC/u_ntt_core/u_pe1/u_reducer/prod_sub_s2[7]_i_9 (pin CPU/PQC/u_ntt_core/u_pe1/u_reducer/prod_sub_s2[7]_i_9/I1) in site SLICE_X4Y34 is not included in the LUT equation: 'O6=(A6+~A6)*((A4*(~A1))+((~A4)*A1))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#19 Warning
+LUT equation term check  
+Used physical LUT pin 'A3' of cell CPU/PQC/u_ntt_core/u_pe3/u_reducer/prod_sub_s2[3]_i_7 (pin CPU/PQC/u_ntt_core/u_pe3/u_reducer/prod_sub_s2[3]_i_7/I1) in site SLICE_X1Y19 is not included in the LUT equation: 'O6=(A6+~A6)*((A1*(~A2))+((~A1)*A2))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#20 Warning
+LUT equation term check  
+Used physical LUT pin 'A3' of cell CPU/PQC/u_ntt_core/u_pe3/u_reducer/prod_sub_s2[7]_i_8 (pin CPU/PQC/u_ntt_core/u_pe3/u_reducer/prod_sub_s2[7]_i_8/I1) in site SLICE_X1Y20 is not included in the LUT equation: 'O6=(A6+~A6)*((A4*(~A2))+((~A4)*A2))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#21 Warning
+LUT equation term check  
+Used physical LUT pin 'A3' of cell CPU/PQC/u_ntt_core/u_pe3/u_reducer/prod_sub_s2[7]_i_9 (pin CPU/PQC/u_ntt_core/u_pe3/u_reducer/prod_sub_s2[7]_i_9/I1) in site SLICE_X1Y20 is not included in the LUT equation: 'O6=(A6+~A6)*((A4*(~A2))+((~A4)*A2))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#22 Warning
+LUT equation term check  
+Used physical LUT pin 'A4' of cell CPU/PQC/u_ntt_core/u_pe0/u_reducer/prod_sub_s2[31]_i_20 (pin CPU/PQC/u_ntt_core/u_pe0/u_reducer/prod_sub_s2[31]_i_20/I1) in site SLICE_X48Y39 is not included in the LUT equation: 'O6=(A1*A6)+(A1*(~A6)*A5)+(A1*(~A6)*(~A5)*(~A3))+((~A1))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#23 Warning
+LUT equation term check  
+Used physical LUT pin 'A4' of cell CPU/PQC/u_ntt_core/u_pe1/u_reducer/prod_sub_s2[31]_i_20 (pin CPU/PQC/u_ntt_core/u_pe1/u_reducer/prod_sub_s2[31]_i_20/I1) in site SLICE_X6Y40 is not included in the LUT equation: 'O6=(A2*A3)+(A2*(~A3)*A6)+(A2*(~A3)*(~A6)*(~A5))+((~A2))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#24 Warning
+LUT equation term check  
+Used physical LUT pin 'A4' of cell CPU/PQC/u_ntt_core/u_pe1/u_reducer/prod_sub_s2[3]_i_8 (pin CPU/PQC/u_ntt_core/u_pe1/u_reducer/prod_sub_s2[3]_i_8/I1) in site SLICE_X4Y33 is not included in the LUT equation: 'O6=(A6+~A6)*((A3*(~A1))+((~A3)*A1))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#25 Warning
+LUT equation term check  
+Used physical LUT pin 'A4' of cell CPU/PQC/u_ntt_core/u_pe1/u_reducer/prod_sub_s2[3]_i_9 (pin CPU/PQC/u_ntt_core/u_pe1/u_reducer/prod_sub_s2[3]_i_9/I1) in site SLICE_X4Y33 is not included in the LUT equation: 'O6=(A6+~A6)*((A3*(~A1))+((~A3)*A1))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#26 Warning
+LUT equation term check  
+Used physical LUT pin 'A4' of cell CPU/PQC/u_ntt_core/u_pe3/u_reducer/prod_sub_s2[3]_i_8 (pin CPU/PQC/u_ntt_core/u_pe3/u_reducer/prod_sub_s2[3]_i_8/I1) in site SLICE_X1Y19 is not included in the LUT equation: 'O6=(A6+~A6)*((A3*(~A2))+((~A3)*A2))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#27 Warning
+LUT equation term check  
+Used physical LUT pin 'A4' of cell CPU/PQC/u_ntt_core/u_pe3/u_reducer/prod_sub_s2[3]_i_9 (pin CPU/PQC/u_ntt_core/u_pe3/u_reducer/prod_sub_s2[3]_i_9/I1) in site SLICE_X1Y19 is not included in the LUT equation: 'O6=(A6+~A6)*((A5*(~A2))+((~A5)*A2))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#28 Warning
+LUT equation term check  
+Used physical LUT pin 'A4' of cell CPU/PQC/u_ntt_core/u_pe3/u_reducer/prod_sub_s2[7]_i_6 (pin CPU/PQC/u_ntt_core/u_pe3/u_reducer/prod_sub_s2[7]_i_6/I1) in site SLICE_X1Y20 is not included in the LUT equation: 'O6=(A6+~A6)*((A3*(~A5))+((~A3)*A5))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#29 Warning
+LUT equation term check  
+Used physical LUT pin 'A4' of cell CPU/PQC/u_ntt_core/u_pe3/u_reducer/prod_sub_s2[7]_i_7 (pin CPU/PQC/u_ntt_core/u_pe3/u_reducer/prod_sub_s2[7]_i_7/I1) in site SLICE_X1Y20 is not included in the LUT equation: 'O6=(A6+~A6)*((A2*(~A5))+((~A2)*A5))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#30 Warning
+LUT equation term check  
+Used physical LUT pin 'A5' of cell CPU/PQC/u_ntt_core/u_pe2/u_reducer/prod_sub_s2[3]_i_8 (pin CPU/PQC/u_ntt_core/u_pe2/u_reducer/prod_sub_s2[3]_i_8/I1) in site SLICE_X56Y36 is not included in the LUT equation: 'O6=(A6+~A6)*((A1*(~A4))+((~A1)*A4))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#31 Warning
+LUT equation term check  
+Used physical LUT pin 'A5' of cell CPU/PQC/u_ntt_core/u_pe2/u_reducer/prod_sub_s2[3]_i_9 (pin CPU/PQC/u_ntt_core/u_pe2/u_reducer/prod_sub_s2[3]_i_9/I1) in site SLICE_X56Y36 is not included in the LUT equation: 'O6=(A6+~A6)*((A3*(~A2))+((~A3)*A2))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#32 Warning
+LUT equation term check  
+Used physical LUT pin 'A5' of cell CPU/PQC/u_ntt_core/u_pe2/u_reducer/prod_sub_s2[7]_i_6 (pin CPU/PQC/u_ntt_core/u_pe2/u_reducer/prod_sub_s2[7]_i_6/I1) in site SLICE_X56Y37 is not included in the LUT equation: 'O6=(A6+~A6)*((A3*(~A1))+((~A3)*A1))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#33 Warning
+LUT equation term check  
+Used physical LUT pin 'A5' of cell CPU/PQC/u_ntt_core/u_pe2/u_reducer/prod_sub_s2[7]_i_7 (pin CPU/PQC/u_ntt_core/u_pe2/u_reducer/prod_sub_s2[7]_i_7/I1) in site SLICE_X56Y37 is not included in the LUT equation: 'O6=(A6+~A6)*((A3*(~A1))+((~A3)*A1))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#34 Warning
+LUT equation term check  
+Used physical LUT pin 'A5' of cell CPU/PQC/u_ntt_core/u_pe2/u_reducer/prod_sub_s2[7]_i_8 (pin CPU/PQC/u_ntt_core/u_pe2/u_reducer/prod_sub_s2[7]_i_8/I1) in site SLICE_X56Y37 is not included in the LUT equation: 'O6=(A6+~A6)*((A4*(~A2))+((~A4)*A2))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#35 Warning
+LUT equation term check  
+Used physical LUT pin 'A5' of cell CPU/PQC/u_ntt_core/u_pe2/u_reducer/prod_sub_s2[7]_i_9 (pin CPU/PQC/u_ntt_core/u_pe2/u_reducer/prod_sub_s2[7]_i_9/I1) in site SLICE_X56Y37 is not included in the LUT equation: 'O6=(A6+~A6)*((A1*(~A2))+((~A1)*A2))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#36 Warning
+LUT equation term check  
+Used physical LUT pin 'A6' of cell CPU/PQC/u_ntt_core/u_pe3/u_reducer/prod_sub_s2[31]_i_20 (pin CPU/PQC/u_ntt_core/u_pe3/u_reducer/prod_sub_s2[31]_i_20/I1) in site SLICE_X0Y28 is not included in the LUT equation: 'O6=(A3*A1)+(A3*(~A1)*A2)+(A3*(~A1)*(~A2)*(~A4))+((~A3))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+
