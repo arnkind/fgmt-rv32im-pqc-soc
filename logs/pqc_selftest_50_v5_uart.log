@@ -1,0 +1,38 @@
+
+=== Basys 3 RV32IM+FGMT+PQC Silicon Self-Test @ 50 MHz ===
+Standards: NIST FIPS 203 (ML-KEM), FIPS 204 (ML-DSA), FN-DSA (Falcon-512)
+
+[1] ML-KEM / Kyber-256 (q=3329, N=256)
+  PASS KYB_NTT : 256/256 BIT-EXACT
+  PASS KYB_RT  : 256/256 BIT-EXACT
+  PASS KYB_PWM : 256/256 BIT-EXACT
+  PQC_CYC NTT=262 (zero=262) INTT=331 PWM=72 | CT: PASS
+
+[2] ML-DSA / Dilithium-256 (q=8380417, N=256)
+  PASS DIL_NTT_A : 256/256 BIT-EXACT
+  PASS DIL_NTT_B : 256/256 BIT-EXACT
+  PASS DIL_MUL   : 256/256 BIT-EXACT
+  PQC_CYC NTT=299 (zero=299) INTT=368 PWM=72 | CT: PASS
+
+[3] FN-DSA / Falcon-512 (q=12289, N=512)
+  PASS FAL_NTT_A : 512/512 BIT-EXACT
+  PASS FAL_NTT_B : 512/512 BIT-EXACT
+  PASS FAL_MUL   : 512/512 BIT-EXACT
+  PQC_CYC NTT=624 (zero=624) INTT=757 PWM=136 | CT: PASS
+
+[4] 2-Hart FGMT + PQC A/B Latency-Hiding Benchmark
+  PQC-Only (H0)    : 13504 cyc
+  Compute-Only (H0): 10856 cyc
+  Mode A (1T Block): 24360 cyc | pqc=0x00000a7f hash=0x92211832
+  Mode B (2T FGMT) : 10819 cyc | pqc=0x00000a7f hash=0x92211832
+  Cycles Saved     : 13541 | Speedup: 2.25x
+  CHECKSUM MATCH   : PASS (Bit-Identical A == B)
+
+--- HARDWARE PMU ---
+PMU mcycle       : 5486377
+PMU minstret     : 4227848
+PMU pqc_cyc      : 54048
+PMU dual_iss_cyc : 15065
+PMU agg_IPC      : 0.770
+OVERALL RESULT   : ALL 9 NIST VECTORS + CT + 2T FGMT PASS!
+=== DONE ===

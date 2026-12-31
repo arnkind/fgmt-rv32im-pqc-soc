@@ -1,0 +1,35 @@
+
+=== Basys 3 RV32IM+PQC SoC | CoreMark 1.0 @ 50 MHz ===
+Contexts: 2 (FGMT Dual-Hart) | Mode: PERFORMANCE (0, 0, 0x66) | Iter/ctx: 2000
+Flags: -O3 -funroll-loops -falign-functions=8 -march=rv32im_zicsr -mabi=ilp32
+Running...
+2K performance run parameters for coremark.
+CoreMark Size    : 666
+Total ticks      : 1043331426
+Total time (secs): 20
+Iterations/Sec   : 200
+Iterations       : 4000
+Compiler version : GCC 13.4.0
+Compiler flags   : -O3 -funroll-loops -falign-functions=8 -march=rv32im_zicsr -mabi=ilp32
+Parallel FGMT : 2
+Memory location  : STACK
+seedcrc          : 0x0000e9f5
+[0]crclist       : 0x0000e714
+[1]crclist       : 0x0000e714
+[0]crcmatrix     : 0x00001fd7
+[1]crcmatrix     : 0x00001fd7
+[0]crcstate      : 0x00008e3a
+[1]crcstate      : 0x00008e3a
+[0]crcfinal      : 0x00004983
+[1]crcfinal      : 0x00004983
+Correct operation validated. See README.md for run and reporting rules.
+--- HARDWARE PMU ---
+PMU minstret     : 1126775275 (hi=0)
+PMU dual_iss_cyc : 290763780 (27.9%)
+PMU pqc_cyc      : 0
+PMU agg_IPC      : 1.080
+PMU h0_ticks     : 1043330890
+PMU h1_ticks     : 1034698312
+CoreMark 1.0 : 191.694 / GCC 13.4.0 -O3 -funroll-loops -falign-functions=8 -march=rv32im_zicsr -mabi=ilp32 / STACK / 2:FGMT
+CM/MHz       : 3.834
+=== DONE ===
