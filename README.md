@@ -1,9 +1,10 @@
-# FGMT RV32IM + Multi-Standard PQC SoC (VVITU)
+# FGMT RV32IM + Multi-Standard PQC SoC (VVITU) — Release `v1.0`
 
-Public documentation and silicon-verified benchmark artifacts for the **EEMBC CoreMark Benchmark ID `13802`** submission.
+Public documentation and silicon-verified benchmark artifacts for the **EEMBC CoreMark Benchmark ID `13802`** submission (frozen baseline tag: **`v1.0`**).
 
 - **Device Vendor / Organization:** Vasireddy Venkatadri International Technological University (VVITU), Guntur, Andhra Pradesh, India ([https://www.vvitu.ac.in/](https://www.vvitu.ac.in/))
-- **Processor:** Custom synthesizable Dual-Issue FGMT RISC-V (`RV32IM` + `Zicsr` + M/S/U privilege modes + `Sv32` MMU) with an integrated 4-PE multi-standard Post-Quantum Cryptography (NTT/INTT/PWM) accelerator
+- **Processor:** Custom synthesizable Dual-Issue **FGMT (Fine-Grained Multithreading)** RISC-V (`RV32IM` + `Zicsr` + M/S/U privilege modes + `Sv32` MMU) with an integrated 4-PE multi-standard Post-Quantum Cryptography (NTT/INTT/PWM) accelerator
+  - *What is FGMT?* **Fine-Grained Multithreading** — a 5-stage dual-issue in-order pipeline shared by two hardware threads (`Hart 0`, `Hart 1`) with cycle-by-cycle round-robin fetch arbitration. Whenever one hart stalls (e.g., cache refill or non-blocking PQC operation), the pipeline continues issuing instructions from the other hart to hide latency with zero OS context-switch overhead.
 - **Prototyping Platform:** Digilent Basys 3 (`xc7a35tcpg236-1`, AMD/Xilinx Artix-7 FPGA) @ **50.0 MHz**
 - **Operating System:** Bare-metal (no OS)
 - **Compiler:** GCC 13.4.0 (`-O3 -funroll-loops -falign-functions=8 -march=rv32im_zicsr -mabi=ilp32`)
@@ -11,7 +12,7 @@ Public documentation and silicon-verified benchmark artifacts for the **EEMBC Co
 
 ## Documentation
 
-- **Technical Datasheet (Doc ID `VVIT-PQC-DS-001`, Rev 1.1):** [`docs/fgmt-rv32im-pqc-datasheet.pdf`](docs/fgmt-rv32im-pqc-datasheet.pdf)
+- **Technical Datasheet (Doc ID `VVIT-PQC-DS-001`, Rev 1.2, Tag `v1.0`):** [`docs/fgmt-rv32im-pqc-datasheet.pdf`](docs/fgmt-rv32im-pqc-datasheet.pdf)
 
 ## Verified Silicon Results (Unified Checkpoint `v5_routed.dcp` @ 50.0 MHz)
 
