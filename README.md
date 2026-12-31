@@ -11,7 +11,7 @@ Public documentation and silicon-verified benchmark artifacts for the **EEMBC Co
 
 ## Documentation
 
-- **Technical Datasheet (11 pages, Doc ID `VVIT-PQC-DS-001`, Rev 1.0):** [`docs/fgmt-rv32im-pqc-datasheet.pdf`](docs/fgmt-rv32im-pqc-datasheet.pdf)
+- **Technical Datasheet (Doc ID `VVIT-PQC-DS-001`, Rev 1.1):** [`docs/fgmt-rv32im-pqc-datasheet.pdf`](docs/fgmt-rv32im-pqc-datasheet.pdf)
 
 ## Verified Silicon Results (Unified Checkpoint `v5_routed.dcp` @ 50.0 MHz)
 
@@ -20,9 +20,14 @@ Public documentation and silicon-verified benchmark artifacts for the **EEMBC Co
 | **CoreMark 1.0 (Performance)** | `2:FGMT`, 2×2000 iter, `STACK` | **191.694 CoreMark** (`3.834 CM/MHz`, `1,043,331,426` ticks) | [`logs/r3_perf_50_v5_uart.log`](logs/r3_perf_50_v5_uart.log) |
 | **CoreMark 1.0 (Validation)** | `2:FGMT`, 2×2000 iter, `STACK` | **191.573 CoreMark** (`3.831 CM/MHz`, `1,043,986,046` ticks) | [`logs/r3_val_50_v5_uart.log`](logs/r3_val_50_v5_uart.log) |
 | **PQC Self-Test & FGMT A/B** | ML-KEM (Kyber-256), ML-DSA (Dilithium-256), FN-DSA (Falcon-512) | **9/9 NIST vectors bit-exact**, `CT: PASS`, **2.25×** 2-hart speedup | [`logs/pqc_selftest_50_v5_uart.log`](logs/pqc_selftest_50_v5_uart.log) |
+| **PQC Silicon Probe** | DMA / Flush / Echo / PWM sanity | **7/7 checks `256/256` PASS** | [`logs/pqc_probe_50_v5_uart.log`](logs/pqc_probe_50_v5_uart.log) |
 
-Full archive manifest and checksums: [`logs/MANIFEST.md`](logs/MANIFEST.md) · [`logs/SHA256SUMS.txt`](logs/SHA256SUMS.txt)
+## Implementation & Verification Reports (`reports/`)
+
+- **Vivado 2026.1 Post-Route Reports (`v5_routed.dcp`):** [`timing.rpt`](reports/timing.rpt) · [`util.rpt`](reports/util.rpt) · [`util_hier.rpt`](reports/util_hier.rpt) · [`power.rpt`](reports/power.rpt) · [`drc.rpt`](reports/drc.rpt) · [`route_status.rpt`](reports/route_status.rpt) · [`pqc_dsp_check.rpt`](reports/pqc_dsp_check.rpt)
+- **IEEE 1800 / UVM 1.2 Suite:** [`m45_uvm_report.txt`](reports/m45_uvm_report.txt)
+- **Archive Manifest & Checksums:** [`logs/MANIFEST.md`](logs/MANIFEST.md) · [`logs/SHA256SUMS.txt`](logs/SHA256SUMS.txt)
 
 ## Honest Scope Note
 
-This repository hosts the public technical datasheet and raw FPGA verification logs referenced by EEMBC Benchmark ID `13802`. The hardware PQC coprocessor accelerates the core lattice polynomial kernels (**NTT, INTT, and pointwise multiplication**) across Kyber-256, Dilithium-256, and Falcon-512; full protocol wrappers (TRNG, SHA-3/SHAKE/Keccak, sampling) run in software above the accelerator.
+This public repository contains the technical datasheet, raw Basys 3 UART logs, and Vivado/UVM verification reports referenced by EEMBC Benchmark ID `13802`. Proprietary Verilog RTL sources and routed DCP/bitstream binaries are kept in the private build archive. The hardware PQC coprocessor accelerates the core lattice polynomial kernels (**NTT, INTT, and pointwise multiplication**) across Kyber-256, Dilithium-256, and Falcon-512; full protocol wrappers (TRNG, SHA-3/SHAKE/Keccak, sampling) run in software above the accelerator.
